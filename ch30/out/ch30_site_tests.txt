@@ -1,0 +1,13 @@
+engine tests 23/23
+independent 308 mismatches 0
+    sigma 0.1 spend 30: JS 0.076 vs Python 0.074
+    sigma 0.15 spend 36: JS 0.295 vs Python 0.290
+    sigma 0.12 spend 28: JS 0.076 vs Python 0.074
+consistency checks 21 mismatches 0
+smoke 852 screens 49 bad 0
+화면 E03 이 읽는 파일과 새로 돌린 결과
+  엔진 시험 23건, 이름·통과 일치: True
+  독립 대조 308건, 일치: True
+  독립 대조 구성(이름의 첫 낱말)
+    survival 54, annuity 162, medical 54, claim 24
+    depletion 4, deterministic 4, Monte 6
